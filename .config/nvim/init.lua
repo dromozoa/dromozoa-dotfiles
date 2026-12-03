@@ -21,7 +21,7 @@ local opt = vim.opt
 
 opt.mouse = ""
 
-opt.ambiwidth = "double"
+opt.ambiwidth = "single"
 opt.fileformats = { "unix", "dos", "mac" }
 opt.fileencodings = { "ucs-bom", "utf-8", "cp932", "euc-jp", "utf-16" }
 

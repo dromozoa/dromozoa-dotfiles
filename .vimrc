@@ -22,7 +22,7 @@ let g:netrw_home="~/.vim"
 " というエラーが出る件のワークアラウンド
 let g:html_expr_folding=1
 
-set ambiwidth=double
+set ambiwidth=single
 set fileformats=unix,dos,mac
 set fileencodings=ucs-bom,utf-8,cp932,euc-jp,utf-16
 
