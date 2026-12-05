@@ -25,6 +25,7 @@ $HOME/prefixes/dromozoa55/bin:\
 $HOME/prefixes/dromozoa/bin:\
 /opt/dromozoa55/bin:\
 /opt/dromozoa/bin:\
+$HOME/.local/bin:\
 /usr/local/bin:\
 /usr/bin:\
 /bin:\
