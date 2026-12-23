@@ -58,20 +58,23 @@ opt.modeline = true
 opt.modelines = 5
 opt.wildmode = { "longest", "list" }
 
-opt.autocomplete = true
-opt.autocompletedelay = 80
+if vim.fn.exists "+autocomplete" == 1 then
+  opt.autocomplete = true
+  opt.autocompletedelay = 80
+  opt.completeopt = {
+    "menuone",
+    "noselect",
+    "fuzzy",
+    "popup",
+  }
+  opt.completeitemalign = { "kind", "abbr", "menu" }
+end
 
-opt.completeopt = {
-  "menuone",
-  "noselect",
-  "fuzzy",
-  "popup",
-}
-opt.completeitemalign = { "kind", "abbr", "menu" }
-
--- opt.pumborder = "solid"
-opt.pumheight = 12
-opt.pummaxwidth = 80
+if vim.fn.exists "+pummaxwidth" == 1 then
+  -- opt.pumborder = "solid"
+  opt.pumheight = 12
+  opt.pummaxwidth = 80
+end
 
 vim.cmd "packadd! matchit"
 vim.cmd "syntax enable"
